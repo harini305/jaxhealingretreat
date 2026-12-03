@@ -13,12 +13,13 @@ export default function Home() {
     <ScrollScenes>
       <Hero />
       <section className="intro-editorial">
-        <div className="intro-editorial__media" data-mask><Image src="/images/jax-38.webp" alt="A facilitator gently supporting a guest’s hand during a JAX healing session" sizes="100vw" /></div>
-        <div className="intro-editorial__body">
+        <div className="intro-editorial__copy">
           <h2>A sanctuary for the work that changes us.</h2>
           <p className="lead">More than a venue, JAX is a dedicated partner in creating impactful, life-changing experiences.</p>
-          <div><p>In the heart of Uluwatu, intentional design and comprehensive support come together for holistic practitioners, yoga teachers and anyone ready for a deeper connection with themselves.</p><Link href="/about" prefetch={false} className="text-link">The story behind JAX</Link></div>
+          <p>In the heart of Uluwatu, intentional design and comprehensive support come together for holistic practitioners, yoga teachers and anyone ready for a deeper connection with themselves.</p>
+          <Link href="/about" prefetch={false} className="text-link">The story behind JAX</Link>
         </div>
+        <div className="intro-editorial__media" data-mask><Image src="/images/jax-01.webp" alt="Guests sitting together in a guided meditation at JAX" sizes="(max-width: 700px) 100vw, 58vw" /></div>
       </section>
       <OfferingIndex />
       <RetreatJourney />
