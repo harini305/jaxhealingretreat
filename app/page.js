@@ -19,7 +19,12 @@ export default function Home() {
           <p>In the heart of Uluwatu, intentional design and comprehensive support come together for holistic practitioners, yoga teachers and anyone ready for a deeper connection with themselves.</p>
           <Link href="/about" prefetch={false} className="text-link">The story behind JAX</Link>
         </div>
-        <div className="intro-editorial__media" data-mask><Image src="/images/jax-01.webp" alt="Guests sitting together in a guided meditation at JAX" sizes="(max-width: 700px) 100vw, 58vw" /></div>
+        <div className="intro-editorial__media" data-mask>
+          <div className="intro-editorial__tile"><Image src="/images/jax-01.webp" alt="Guests sitting together in a guided meditation at JAX" sizes="(max-width: 700px) 50vw, 29vw" /></div>
+          <div className="intro-editorial__tile"><Image src="/images/jax-38.webp" alt="Gentle hands-on support during a healing session" sizes="(max-width: 700px) 50vw, 29vw" /></div>
+          <div className="intro-editorial__tile"><Image src="/images/jax-23.webp" alt="A private riverstone bathtub surrounded by warm timber" sizes="(max-width: 700px) 50vw, 29vw" /></div>
+          <div className="intro-editorial__tile"><Image src="/images/jax-26.webp" alt="A JAX chef presenting a colourful plate of fresh food" sizes="(max-width: 700px) 50vw, 29vw" /></div>
+        </div>
       </section>
       <OfferingIndex />
       <RetreatJourney />
