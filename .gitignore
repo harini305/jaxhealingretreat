@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.source-assets/
+.skill-source/
+.taste-skill/
+*.log
+.DS_Store
