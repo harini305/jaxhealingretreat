@@ -28,12 +28,12 @@ export default function EnquiryForm() {
 
   return (
     <form className="enquiry-form" onSubmit={submit}>
-      <div className="field field--full"><label htmlFor="name">Your name</label><input id="name" name="name" autoComplete="name" required placeholder="How should we address you?" /></div>
-      <div className="field field--full"><label htmlFor="email">Email address <span>Optional</span></label><input id="email" name="email" type="email" autoComplete="email" placeholder="you@example.com" /></div>
-      <div className="field field--full"><label htmlFor="interest">I am interested in</label><select id="interest" name="interest" defaultValue="Hosting a retreat"><option>Hosting a retreat</option><option>Five-day healing retreat</option><option>One-day retreat</option><option>Kundalini activation</option><option>Facilitator training</option><option>A private stay</option></select></div>
+      <div className="field"><label htmlFor="name">Your name</label><input id="name" name="name" autoComplete="name" required placeholder="How should we address you?" /></div>
+      <div className="field"><label htmlFor="email">Email address <span>Optional</span></label><input id="email" name="email" type="email" autoComplete="email" placeholder="you@example.com" /></div>
+      <div className="field"><label htmlFor="interest">I am interested in</label><select id="interest" name="interest" defaultValue="Hosting a retreat"><option>Hosting a retreat</option><option>Five-day healing retreat</option><option>One-day retreat</option><option>Kundalini activation</option><option>Facilitator training</option><option>A private stay</option></select></div>
       <div className="field"><label htmlFor="dates">Preferred dates <span>Optional</span></label><input id="dates" name="dates" placeholder="Month or date range" /></div>
       <div className="field"><label htmlFor="guests">Group size <span>Optional</span></label><input id="guests" name="guests" type="number" min="1" max="100" placeholder="Number of guests" /></div>
-      <div className="field field--full"><label htmlFor="message">Tell us what you are imagining</label><textarea id="message" name="message" required rows="5" placeholder="A little about your retreat, your group, or the support you need." /></div>
+      <div className="field field--full"><label htmlFor="message">Tell us what you are imagining</label><textarea id="message" name="message" required rows="3" placeholder="A little about your retreat, your group, or the support you need." /></div>
       <p className="form-note field--full">Continue to WhatsApp to review and send your message. Nothing is submitted or stored on this website.</p>
       {error && <p className="form-error" role="alert">{error}</p>}
       <button className="button button--dark field--full" type="submit">Prepare WhatsApp enquiry</button>

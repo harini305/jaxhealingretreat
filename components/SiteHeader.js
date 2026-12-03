@@ -16,19 +16,18 @@ export default function SiteHeader() {
   const home = pathname === "/";
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
-
-  useEffect(() => {
     history.scrollRestoration = "manual";
-    const update = () => {
-      setScrolled(window.scrollY > 24);
-      const footer = document.querySelector(".site-footer");
-      if (footer) setHidden(footer.getBoundingClientRect().top < window.innerHeight * 0.96);
-    };
+    const update = () => setScrolled(window.scrollY > 24);
     update();
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
+  }, []);
+
+  useEffect(() => {
+    const footer = document.querySelector(".site-footer");
+    const observer = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting));
+    if (footer) observer.observe(footer);
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
