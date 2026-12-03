@@ -327,9 +327,10 @@
 
   @media (min-width: 1101px) {
     .home-intro { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(32px, 4vw, 64px); padding-block: 40px; }
-    .home-intro__images { width: 100%; max-width: none; height: clamp(580px, calc(100svh - 180px), 680px); }
-    .home-intro__image--main { inset: 0; }
-    .home-intro__image--small { width: 34%; height: 38%; right: auto; left: 6%; bottom: 6%; }
+    .home-intro__images { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.75fr); gap: 14px; width: 100%; max-width: none; height: clamp(580px, calc(100svh - 180px), 680px); }
+    .home-intro__image { position: relative; }
+    .home-intro__image--main { inset: auto; }
+    .home-intro__image--small { width: 100%; height: 100%; border: 0; border-radius: 3px; }
   }
 
   @media (max-width: 1100px) {
