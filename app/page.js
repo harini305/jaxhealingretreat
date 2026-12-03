@@ -12,16 +12,12 @@ export default function Home() {
   return (
     <ScrollScenes>
       <Hero />
-      <section className="home-intro">
-        <div className="home-intro__copy" data-enter="left">
+      <section className="intro-editorial">
+        <div className="intro-editorial__media" data-mask><Image src="/images/jax-38.webp" alt="A facilitator gently supporting a guest’s hand during a JAX healing session" sizes="100vw" /></div>
+        <div className="intro-editorial__body">
           <h2>A sanctuary for the work that changes us.</h2>
           <p className="lead">More than a venue, JAX is a dedicated partner in creating impactful, life-changing experiences.</p>
-          <p>In the heart of Uluwatu, intentional design and comprehensive support come together for holistic practitioners, yoga teachers and anyone ready for a deeper connection with themselves.</p>
-          <Link href="/about" prefetch={false} className="text-link">The story behind JAX</Link>
-        </div>
-        <div className="home-intro__images" data-mask>
-          <div className="home-intro__image home-intro__image--main"><Image src="/images/jax-01.webp" alt="A facilitator holding space for a guest at JAX" sizes="(max-width: 800px) 82vw, 35vw" /></div>
-          <div className="home-intro__image home-intro__image--small"><Image src="/images/jax-08.webp" alt="A peaceful meditation practice at JAX" sizes="(max-width: 800px) 44vw, 18vw" /></div>
+          <div><p>In the heart of Uluwatu, intentional design and comprehensive support come together for holistic practitioners, yoga teachers and anyone ready for a deeper connection with themselves.</p><Link href="/about" prefetch={false} className="text-link">The story behind JAX</Link></div>
         </div>
       </section>
       <OfferingIndex />
