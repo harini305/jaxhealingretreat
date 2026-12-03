@@ -1,0 +1,11 @@
+.git
+.next
+node_modules
+.source-assets
+.skill-source
+.taste-skill
+.vercel
+docs
+scripts
+.env*
+*.log
