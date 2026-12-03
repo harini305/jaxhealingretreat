@@ -4,7 +4,7 @@
 
 - Archetype: quiet, cinematic and narrative; the site should feel like a held breath rather than a effects showcase.
 - Signature: a sticky retreat-journey image frame that crossfades through JAX photography as guests move from arrival to practice, nourishment and integration. The sequence explains how the retreat holds a complete week.
-- Supporting motion: three-frame cinematic hero with a single zoom wrapper per frame; one masked editorial statement; a native scroll-snap photo gallery with a keyboard-accessible lightbox; CSS state changes for navigation, buttons and FAQs.
+- Supporting motion: three-frame cinematic hero with a single zoom wrapper per frame; one masked editorial statement; GSAP Flip position rotation in the photo gallery with a keyboard-accessible lightbox; CSS state changes for navigation, buttons and FAQs. Gallery rotation pauses on hover, focus, open lightbox, off-screen state and reduced motion.
 - Tempo: measured, with short UI feedback and slower media transitions.
 - Primary visitor task: understand the venue and make a retreat or hosting enquiry.
 
